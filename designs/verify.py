@@ -1,6 +1,9 @@
 """Check stored coefficients independently of MATLAB's time-domain tests."""
 from rebuild import cases, design, np, signal, Path
 
+if not __debug__:
+    raise SystemExit('designs/verify.py requires assertions enabled; run without -O')
+
 root = Path(__file__).resolve().parents[1] / 'tables'
 for name, fs, notch, fir, iir, taps in cases:
     expected = design(fs, notch, fir, iir, taps)
