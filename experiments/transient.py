@@ -1,0 +1,14 @@
+from moving import tracks
+from matched import np,require
+
+def crossing(t,x,threshold,after):
+    ids = np.flatnonzero((t>=after)&(x>=threshold))
+    return None if not ids.size else float(t[ids[0]])
+
+def check():
+    t,a = tracks()
+    hits = [crossing(t,y,.2,19) for y in a[1:]]
+    require(all(v is not None for v in hits) and hits[0]>hits[1],'unexpected order')
+    np.testing.assert_allclose(hits,[21.7575,20.7975],atol=1e-10)
+    require(crossing(t,a[1],2,19) is None,'false detection')
+    return hits
