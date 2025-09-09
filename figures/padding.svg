@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img">
+<title>Padding cannot replace a longer observation</title><desc>Both traces use a 1024-point FFT. Only the four-second record separates the 10 and 10.5 Hz tones here.</desc>
+<rect width="960" height="450" fill="#fafaf7"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#18314a">
+<text x="36.00" y="43.00" text-anchor="start" font-size="28" font-weight="700" fill="#18314a">Padding cannot replace a longer observation</text>
+<text x="36.00" y="73.00" text-anchor="start" font-size="17" font-weight="400" fill="#18314a">Both traces use a 1024-point FFT. Only the four-second record separates the 10 and 10.5 Hz tones here.</text>
+<text x="36.00" y="114.00" text-anchor="start" font-size="15" font-weight="700" fill="#18314a">Amplitude</text>
+<path d="M100 375.00h804" stroke="#cfd8da"/>
+<text x="86.00" y="380.00" text-anchor="end" font-size="14" font-weight="400" fill="#18314a">0</text>
+<path d="M100 316.25h804" stroke="#cfd8da"/>
+<text x="86.00" y="321.25" text-anchor="end" font-size="14" font-weight="400" fill="#18314a">0.5</text>
+<path d="M100 257.50h804" stroke="#cfd8da"/>
+<text x="86.00" y="262.50" text-anchor="end" font-size="14" font-weight="400" fill="#18314a">1</text>
+<path d="M100 198.75h804" stroke="#cfd8da"/>
+<text x="86.00" y="203.75" text-anchor="end" font-size="14" font-weight="400" fill="#18314a">1.5</text>
+<path d="M100 140.00h804" stroke="#cfd8da"/>
+<text x="86.00" y="145.00" text-anchor="end" font-size="14" font-weight="400" fill="#18314a">2</text>
+<text x="100.00" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">8</text>
+<text x="278.67" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">9</text>
+<text x="457.33" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">10</text>
+<text x="546.67" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">10.5</text>
+<text x="636.00" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">11</text>
+<text x="814.67" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">12</text>
+<text x="904.00" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">12.5</text>
+<text x="502.00" y="431.00" text-anchor="middle" font-size="16" font-weight="600" fill="#18314a">Frequency (Hz)</text>
+<polyline points="100.00,357.67 111.17,360.95 122.33,365.02 133.50,369.77 144.67,374.94 155.83,369.30 167.00,363.50 178.17,357.78 189.33,352.37 200.50,347.52 211.67,343.48 222.83,340.47 234.00,338.73 245.17,338.44 256.33,339.78 267.50,342.87 278.67,347.80 289.83,354.60 301.00,363.28 312.17,373.75 323.33,364.08 334.50,350.38 345.67,335.37 356.83,319.29 368.00,302.44 379.17,285.13 390.33,267.71 401.50,250.54 412.67,233.97 423.83,218.35 435.00,204.03 446.17,191.33 457.33,180.52 468.50,171.84 479.67,165.50 490.83,161.64 502.00,160.35 513.17,161.65 524.33,165.51 535.50,171.85 546.67,180.52 557.83,191.32 569.00,204.02 580.17,218.32 591.33,233.92 602.50,250.47 613.67,267.62 624.83,285.02 636.00,302.30 647.17,319.13 658.33,335.19 669.50,350.19 680.67,363.88 691.83,373.94 703.00,363.46 714.17,354.77 725.33,347.93 736.50,342.97 747.67,339.84 758.83,338.45 770.00,338.68 781.17,340.37 792.33,343.31 803.50,347.30 814.67,352.10 825.83,357.46 837.00,363.15 848.17,368.92 859.33,374.55 870.50,370.15 881.67,365.38 892.83,361.27 904.00,357.95" fill="none" stroke="#086e75" stroke-width="2.7"/>
+<path d="M458 109h31" stroke="#086e75" stroke-width="3"/>
+<text x="498.00" y="114.00" text-anchor="start" font-size="15" font-weight="700" fill="#086e75">1 second</text>
+<polyline points="100.00,375.00 111.17,369.69 122.33,367.23 133.50,369.31 144.67,375.00 155.83,368.87 167.00,365.99 178.17,368.37 189.33,375.00 200.50,367.79 211.67,364.35 222.83,367.12 234.00,375.00 245.17,366.31 256.33,362.06 267.50,365.34 278.67,375.00 289.83,364.14 301.00,358.63 312.17,362.62 323.33,375.00 334.50,360.60 345.67,352.84 356.83,357.81 368.00,375.00 379.17,353.62 390.33,340.48 401.50,346.48 412.67,375.00 423.83,330.90 435.00,286.33 446.17,258.23 457.33,257.50 468.50,283.55 479.67,324.04 490.83,360.13 502.00,375.00 513.17,361.66 524.33,326.21 535.50,285.09 546.67,257.50 557.83,256.70 569.00,284.16 580.17,329.36 591.33,375.00 602.50,344.95 613.67,338.31 624.83,352.08 636.00,375.00 647.17,356.27 658.33,350.66 669.50,359.06 680.67,375.00 691.83,361.07 703.00,356.45 714.17,362.60 725.33,375.00 736.50,363.80 747.67,359.88 758.83,364.77 770.00,375.00 781.17,365.57 792.33,362.16 803.50,366.25 814.67,375.00 825.83,366.82 837.00,363.80 848.17,367.32 859.33,375.00 870.50,367.76 881.67,365.04 892.83,368.14 904.00,375.00" fill="none" stroke="#b94826" stroke-width="2.7" stroke-dasharray="7 4"/>
+<path d="M698 109h31" stroke="#b94826" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="738.00" y="114.00" text-anchor="start" font-size="15" font-weight="700" fill="#b94826">4 seconds</text>
+</g></svg>
