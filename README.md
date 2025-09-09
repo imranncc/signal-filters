@@ -39,3 +39,19 @@ Each case builds samples and reads two plain numeric tables. The comparison runs
 Read the [design targets](docs/Designs.md), [function contracts](docs/API.md), [engineering decisions](docs/Decisions.md) and [diagnosis guide](runbooks/Diagnosis.md). Run `python3 -B designs/verify.py` with NumPy and SciPy for the optional coefficient audit.
 
 The probes test numerical behavior on coherent tones. Real recordings, motion artifacts, patient interpretation, acquisition hardware and streaming latency are outside scope. The designs have unequal transition bands and costs. These examples cannot rank filter families in general.
+
+## Explore the full lab
+
+![Velocity filters with visibly different lower pass edges](figures/boundary.svg)
+
+Run `report = reviewSignals;` for all MATLAB checks. Follow [the replay guide](runbooks/Replay.md) to cross-check those results with Python.
+
+| Question | Experiment |
+|---|---|
+| Where did the scale factor go? | [Audit section exports and internal peaks](docs/Exports.md) |
+| Can padding separate close tones? | [Compare observation lengths, windows and fitting](docs/Spectral.md) |
+| Can I pause without resetting a filter? | [Replay blocks and recover a checkpoint](docs/Streaming.md) |
+| What changes with equal frequency limits? | [Compare group delay and precision](docs/Matched.md) |
+| What happens exactly at the boundary? | [Evaluate three edge probes](docs/Edges.md) |
+
+[See all five plots](docs/Gallery.md). The streaming examples replay memory buffers offline. The matched experiment uses a separate FIR design and keeps the four baseline cases unchanged.
