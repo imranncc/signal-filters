@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img">
+<title>A line shifts from 50 to 51 Hz at 20 seconds</title><desc>The largest spectral amplitude from 47 to 54 Hz rises first in the IIR output. Each frame spans 0.64 seconds.</desc>
+<rect width="960" height="450" fill="#fafaf7"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#18314a">
+<text x="36.00" y="43.00" text-anchor="start" font-size="28" font-weight="700" fill="#18314a">A line shifts from 50 to 51 Hz at 20 seconds</text>
+<text x="36.00" y="73.00" text-anchor="start" font-size="17" font-weight="400" fill="#18314a">The largest spectral amplitude from 47 to 54 Hz rises first in the IIR output. Each frame spans 0.64 seconds.</text>
+<text x="36.00" y="114.00" text-anchor="start" font-size="15" font-weight="700" fill="#18314a">Amplitude</text>
+<path d="M100 375.00h804" stroke="#cfd8da"/>
+<text x="86.00" y="380.00" text-anchor="end" font-size="14" font-weight="400" fill="#18314a">0</text>
+<path d="M100 335.83h804" stroke="#cfd8da"/>
+<text x="86.00" y="340.83" text-anchor="end" font-size="14" font-weight="400" fill="#18314a">0.1</text>
+<path d="M100 296.67h804" stroke="#cfd8da"/>
+<text x="86.00" y="301.67" text-anchor="end" font-size="14" font-weight="400" fill="#18314a">0.2</text>
+<path d="M100 257.50h804" stroke="#cfd8da"/>
+<text x="86.00" y="262.50" text-anchor="end" font-size="14" font-weight="400" fill="#18314a">0.3</text>
+<path d="M100 218.33h804" stroke="#cfd8da"/>
+<text x="86.00" y="223.33" text-anchor="end" font-size="14" font-weight="400" fill="#18314a">0.4</text>
+<path d="M100 179.17h804" stroke="#cfd8da"/>
+<text x="86.00" y="184.17" text-anchor="end" font-size="14" font-weight="400" fill="#18314a">0.5</text>
+<path d="M100 140.00h804" stroke="#cfd8da"/>
+<text x="86.00" y="145.00" text-anchor="end" font-size="14" font-weight="400" fill="#18314a">0.6</text>
+<text x="100.00" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">16</text>
+<text x="260.80" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">18</text>
+<text x="421.60" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">20</text>
+<text x="582.40" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">22</text>
+<text x="743.20" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">24</text>
+<text x="904.00" y="400.00" text-anchor="middle" font-size="14" font-weight="400" fill="#18314a">26</text>
+<text x="502.00" y="431.00" text-anchor="middle" font-size="16" font-weight="600" fill="#18314a">Frame center (s)</text>
+<polyline points="112.66,374.98 125.53,374.99 138.39,374.99 151.25,374.98 164.12,374.99 176.98,374.98 189.85,374.99 202.71,374.99 215.57,374.98 228.44,374.99 241.30,374.98 254.17,374.99 267.03,374.99 279.90,374.98 292.76,374.99 305.62,374.98 318.49,374.99 331.35,374.99 344.22,374.98 357.08,374.99 369.94,374.98 382.81,374.99 395.67,374.99 408.53,374.98 421.40,374.96 434.26,374.81 447.13,374.38 459.99,373.66 472.85,372.40 485.72,370.11 498.58,367.37 511.45,362.83 524.31,355.84 537.17,347.29 550.04,327.84 562.90,293.98 575.77,259.36 588.63,239.41 601.50,227.90 614.36,220.67 627.22,217.90 640.09,216.80 652.95,217.22 665.82,217.88 678.68,218.40 691.54,218.76 704.41,218.87 717.27,218.89 730.13,218.89 743.00,218.89 755.86,218.89 768.73,218.89 781.59,218.89 794.45,218.89 807.32,218.89 820.18,218.89 833.05,218.89 845.91,218.89 858.77,218.89 871.64,218.89 884.50,218.89 897.37,218.89" fill="none" stroke="#086e75" stroke-width="2.7"/>
+<path d="M458 109h31" stroke="#086e75" stroke-width="3"/>
+<text x="498.00" y="114.00" text-anchor="start" font-size="15" font-weight="700" fill="#086e75">FIR</text>
+<polyline points="112.66,374.93 125.53,374.93 138.39,374.93 151.25,374.93 164.12,374.93 176.98,374.93 189.85,374.93 202.71,374.93 215.57,374.93 228.44,374.93 241.30,374.93 254.17,374.93 267.03,374.93 279.90,374.93 292.76,374.93 305.62,374.93 318.49,374.93 331.35,374.93 344.22,374.93 357.08,374.93 369.94,374.93 382.81,374.93 395.67,374.93 408.53,374.34 421.40,367.75 434.26,353.88 447.13,338.77 459.99,323.62 472.85,307.53 485.72,292.27 498.58,277.12 511.45,264.20 524.31,252.91 537.17,243.79 550.04,237.09 562.90,231.81 575.77,228.61 588.63,226.22 601.50,225.10 614.36,224.43 627.22,224.34 640.09,224.49 652.95,224.78 665.82,225.19 678.68,225.55 691.54,225.94 704.41,226.24 717.27,226.52 730.13,226.72 743.00,226.88 755.86,226.99 768.73,227.06 781.59,227.11 794.45,227.14 807.32,227.15 820.18,227.15 833.05,227.15 845.91,227.14 858.77,227.14 871.64,227.13 884.50,227.12 897.37,227.11" fill="none" stroke="#b94826" stroke-width="2.7" stroke-dasharray="7 4"/>
+<path d="M698 109h31" stroke="#b94826" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="738.00" y="114.00" text-anchor="start" font-size="15" font-weight="700" fill="#b94826">IIR</text>
+</g></svg>

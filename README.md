@@ -55,3 +55,9 @@ Run `report = reviewSignals;` for all MATLAB checks. Follow [the replay guide](r
 | What happens exactly at the boundary? | [Evaluate three edge probes](docs/Edges.md) |
 
 [See all five plots](docs/Gallery.md). The streaming examples replay memory buffers offline. The matched experiment uses a separate FIR design and keeps the four baseline cases unchanged.
+
+## Follow a changing signal
+
+Run `python3 -B experiments/track.py` for a separate [time-varying interference experiment](docs/Drift.md). A continuous-phase line moves from 50 to 51 Hz. The example measures when each filtered trace crosses the same threshold.
+
+![Response of both filters to a one hertz line shift](figures/drift.svg)
