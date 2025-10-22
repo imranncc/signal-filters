@@ -1,0 +1,15 @@
+MATLAB R2026b • fictional signals
+Earlier fixture run passed. Expanded assertions await a MATLAB run.
+From the repository root run
+    addpath biosignals
+    checkPulse
+
+Expected
+Keep the earlier tied peak. Reject a flat top and return NaN after a dominant spike. Keep events exactly 300 ms apart.
+A single accepted spike must remain visible at sample 120 with no interval or rate.
+
+Observed with the same demo before adding the extra assertions
+Flat top excluded, large spike leaves one accepted peak and no rate
+Pulse median 75.00 vs mean interval rate 60.00 bpm
+
+The figure drew line objects in a hidden window. Interactive layout remains unchecked.
