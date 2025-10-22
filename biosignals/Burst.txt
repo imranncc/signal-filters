@@ -1,0 +1,15 @@
+MATLAB R2026b • fictional signals
+Earlier fixture run passed. Expanded assertions await a MATLAB run.
+From the repository root run
+    addpath biosignals
+    checkBurst
+
+Expected
+The centered threshold crossing leads the trailing one by 50 ms. The shifted windows agree within 1e-12 units.
+At 1.35 s the short and long windows must give 0.685647 and 0.189975 units to six decimal places.
+
+Observed with the same demo before adding the extra assertions
+Threshold crossings 0.280 centered, 0.330 trailing s
+Burst edge 1.0000 vs padded 0.5098, short burst 0.6856 vs 0.1900 a.u.
+
+The figure drew line objects in a hidden window. Interactive layout remains unchecked.
