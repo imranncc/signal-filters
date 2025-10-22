@@ -1,0 +1,15 @@
+MATLAB R2026b • fictional signals
+Earlier fixture run passed. Expanded assertions await a MATLAB run.
+From the repository root run
+    addpath biosignals
+    checkLoad
+
+Expected
+Interior mean absolute errors survive reordering within 1e-10 units. Reject repeated levels. Recover exact curvature on the second fixture.
+Changing one withheld amplitude must leave its own prediction unchanged within 1e-10 units and change a neighboring fit.
+
+Observed with the same demo before adding the extra assertions
+Interior MAE 0.41475 0.54100
+Linear/quadratic SSE 0.81905 0.62857, held-out MAE 0.39317 0.49400
+
+The figure drew line objects in a hidden window. Interactive layout remains unchecked.
