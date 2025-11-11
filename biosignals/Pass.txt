@@ -1,0 +1,15 @@
+MATLAB R2026b • fictional signals
+Earlier fixture run passed. Expanded assertions await a MATLAB run.
+From the repository root run
+    addpath biosignals
+    checkPass
+
+Expected
+The center impulse is unchanged. At the last sample expect 1/16 versus 6/16. Check aligned waveforms within 1e-11 units.
+For the last impulse the negative sidelobe must be −2/16 before extension and −4/16 afterward.
+
+Observed with the same demo before adding the extra assertions
+Final impulse truncated 0.0625 extended 0.3750
+15 Hz gains 0.500 and 0.250, 30 Hz gains 1.000 and 1.000
+
+The figure drew line objects in a hidden window. Interactive layout remains unchecked.
