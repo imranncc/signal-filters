@@ -1,0 +1,15 @@
+MATLAB R2026b • fictional signals
+Earlier fixture run passed. Expanded assertions await a MATLAB run.
+From the repository root run
+    addpath biosignals
+    checkBlink
+
+Expected
+Preserve irregular gaps. Reject a repeated time or invalid sign. A second flip restores the original direction.
+A mixed-sign control must reverse only the horizontal values and preserve both vertical signs.
+
+Observed with the same demo before adding the extra assertions
+Horizontal peak -0.40 after correction, 0.40 after two, vertical -0.996
+Independent blink durations 2.0 and 1.2 s
+
+The figure drew line objects in a hidden window. Interactive layout remains unchecked.
