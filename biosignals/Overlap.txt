@@ -1,0 +1,14 @@
+MATLAB R2026b • fictional signals
+Earlier fixture run passed. Expanded assertions await a MATLAB run.
+From the repository root run
+    addpath biosignals
+    checkOverlap
+
+Expected
+Coincident trains and a single alternating train agree exactly. A 125 ms shift breaks equality by one unit.
+Check the component peak positions and the complete sum independently before comparing with the alternate train.
+
+Observed with the same demo before adding the extra assertions
+Component and mixture bpm 120 60 120, residual 0.0, shifted 1.0
+
+The figure drew line objects in a hidden window. Interactive layout remains unchecked.
