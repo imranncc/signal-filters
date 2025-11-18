@@ -1,0 +1,6 @@
+MATLAB R2026b | Fictional samples | Rows start at one
+
+addpath properties
+checkPrefix
+
+Offset has no prefix mismatch. Preview differs at row 3 (3 vs 8).
