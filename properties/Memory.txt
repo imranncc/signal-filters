@@ -1,0 +1,6 @@
+MATLAB R2026b | Fictional samples | Rows start at one
+
+addpath properties
+checkMemoryProbe
+
+At row 3 both inputs equal 4. Identity and square agree. Delay returns 1 vs 6.
