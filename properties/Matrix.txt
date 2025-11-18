@@ -1,0 +1,14 @@
+MATLAB R2026b | Fictional samples | Rows start at one
+
+addpath properties
+checkPropertyDemo
+
+                   CausalityViolation    MemorylessViolation    LinearityViolation    ShiftViolation
+                   __________________    ___________________    __________________    ______________
+
+    gain                 false                  false                 false               false     
+    offset               false                  false                 true                false     
+    square               false                  false                 true                false     
+    delay                false                  true                  false               false     
+    preview              true                   true                  false               false     
+    alternating          false                  false                 false               true
