@@ -1,0 +1,6 @@
+MATLAB R2026b | Fictional samples | Rows start at one
+
+addpath properties
+checkFilterContext
+
+Forward output at row 5 stays fixed when row 6 changes. Reverse pass changes 5 to 7. Past change moves 4.5 to 1.5.
