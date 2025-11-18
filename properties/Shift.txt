@@ -1,0 +1,6 @@
+MATLAB R2026b | Fictional samples | Rows start at one
+
+addpath properties
+checkShiftProbe
+
+Delay agrees on rows 2 through 6. Alternating gain agrees at shift 2 and fails at shift 1 on row 2.
