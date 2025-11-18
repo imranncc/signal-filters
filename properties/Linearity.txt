@@ -1,0 +1,6 @@
+MATLAB R2026b | Fictional samples | Rows start at one
+
+addpath properties
+checkLinearProbe
+
+Square at row 2 gives 25 vs 13 for addition and 16 vs -8 for scaling. Offset maps zero to 3.
